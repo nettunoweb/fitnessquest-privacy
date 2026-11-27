@@ -46,6 +46,7 @@ sviluppatore.
 | Profilo (età, sesso, altezza, obiettivi), pasti e diario | Inseriti da te | Personalizzazione di obiettivi e statistiche, funzioni di gioco | Dispositivo (e iCloud privato, se attivo) |
 | Immagini della fotocamera | Fotocamera del dispositivo | Scansione dei codici a barre degli alimenti | Elaborate sul momento, non memorizzate |
 | Foto dei pasti (facoltative) | Fotocamera o libreria foto, su tua scelta | Riconoscimento degli alimenti e stima dei valori nutrizionali | Inviate ad Anthropic per l'analisi, non memorizzate dall'App |
+| Foto del corpo per il check-up corporeo (facoltative, solo maggiorenni) | Fotocamera o libreria foto, su tua scelta | Stima di massa grassa, distribuzione del grasso, tono muscolare e consigli | Inviate ad Anthropic solo quando premi *Analizza*; mai salvate né sincronizzate dall'App. Sul dispositivo resta solo il risultato testuale |
 | Pasti dettati a voce (facoltativi) | Microfono, trascritti dal riconoscimento vocale di iOS | Riconoscimento degli alimenti e stima dei valori nutrizionali | L'audio non viene salvato; il testo trascritto è inviato ad Anthropic solo quando premi *Analizza* |
 | Riepilogo per il coach (facoltativo) | Profilo, diario, pesate e calorie attive di Apple Salute | Consigli personalizzati nella Guida dimagrimento | Inviato ad Anthropic solo quando premi *Analizza la mia settimana*; l'ultimo consiglio resta sul dispositivo |
 | Chiave API Anthropic (facoltativa) | Inserita da te | Accesso alle funzioni Foto, Voce e Coach | Solo nel Portachiavi del dispositivo |
@@ -68,6 +69,9 @@ allo sviluppatore**.
 La fotocamera è usata per scansionare i codici a barre degli alimenti (immagini elaborate sul
 dispositivo, né salvate né trasmesse) e, se usi la funzione *Foto*, per fotografare un pasto.
 Le foto dei pasti vengono trasmesse ad Anthropic solo quando premi *Analizza* (vedi punto 5).
+Se usi il *Check-up corporeo* (riservato ai maggiorenni), la fotocamera serve per scattare le
+foto del corpo: restano solo in memoria finché la schermata è aperta, non vengono salvate nella
+libreria, nell'App o su iCloud e sono inviate ad Anthropic solo quando premi *Analizza*.
 
 ### Microfono e riconoscimento vocale
 Se usi la funzione *Voce*, il microfono registra ciò che detti e il riconoscimento vocale di
@@ -98,12 +102,16 @@ la sincronizzazione dalle impostazioni di iCloud del dispositivo.
   tu:
   - con *Foto* → *Analizza*: la **foto del pasto** (ridimensionata) ed eventuali **note**;
   - con *Voce* → *Analizza*: il **testo trascritto** di ciò che hai dettato;
+  - con *Check-up corporeo* → *Analizza*: le **foto del corpo** (ridimensionate) insieme a sesso,
+    età, altezza, peso e IMC, misure corporee, obiettivo, livello di attività ed esito del
+    check-up precedente;
   - con *Guida dimagrimento* → *Analizza la mia settimana*: un **riepilogo** con età, sesso,
     altezza, livello di attività, obiettivi, pesate degli ultimi 30 giorni, totali giornalieri e
-    nomi degli alimenti degli ultimi 8 giorni e calorie attive giornaliere lette da Apple Salute.
+    nomi degli alimenti degli ultimi 8 giorni, misure corporee, esito dell'ultimo check-up corporeo
+    (solo testo, mai le foto) e calorie attive giornaliere lette da Apple Salute.
 
-  Non vengono mai inviati nome, cognome, email o altri identificativi. Foto e voce non includono
-  profilo, diario o dati di Salute. La richiesta avviene con la tua chiave personale, salvata solo
+  Non vengono mai inviati nome, cognome, email o altri identificativi. Le foto dei pasti e la voce
+  non includono profilo, diario o dati di Salute. La richiesta avviene con la tua chiave personale, salvata solo
   nel Portachiavi del dispositivo, e i dati sono trattati da Anthropic secondo la sua informativa
   (anthropic.com/legal/privacy). Lo sviluppatore non riceve né conserva questi dati.
 - **Apple (riconoscimento vocale):** vedi il paragrafo "Microfono e riconoscimento vocale".
