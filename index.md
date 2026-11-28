@@ -48,7 +48,7 @@ sviluppatore.
 | Foto dei pasti (facoltative) | Fotocamera o libreria foto, su tua scelta | Riconoscimento degli alimenti e stima dei valori nutrizionali | Inviate ad Anthropic per l'analisi, non memorizzate dall'App |
 | Foto del corpo per il check-up corporeo (facoltative, solo maggiorenni) | Fotocamera o libreria foto, su tua scelta | Stima di massa grassa, distribuzione del grasso, tono muscolare e consigli | Inviate ad Anthropic solo quando premi *Analizza*; mai salvate né sincronizzate dall'App. Sul dispositivo resta solo il risultato testuale |
 | Pasti dettati a voce (facoltativi) | Microfono, trascritti dal riconoscimento vocale di iOS | Riconoscimento degli alimenti e stima dei valori nutrizionali | L'audio non viene salvato; il testo trascritto è inviato ad Anthropic solo quando premi *Analizza* |
-| Riepilogo per il coach (facoltativo) | Profilo, diario, pesate e calorie attive di Apple Salute | Consigli personalizzati nella Guida dimagrimento | Inviato ad Anthropic solo quando premi *Analizza la mia settimana*; l'ultimo consiglio resta sul dispositivo |
+| Riepilogo per il coach (facoltativo) | Profilo, diario e ultimi pasti, pesate, misure, check-up e da Apple Salute calorie attive, passi e allenamenti | Valutazione e consigli personalizzati (Coach del tasto AI e Guida dimagrimento) | Inviato ad Anthropic solo quando lo chiedi; l'ultimo consiglio resta sul dispositivo |
 | Chiave API Anthropic (facoltativa) | Inserita da te | Accesso alle funzioni Foto, Voce e Coach | Solo nel Portachiavi del dispositivo |
 
 ### Apple Salute (HealthKit)
@@ -56,8 +56,9 @@ L'App legge e, con il tuo permesso, scrive dati in Apple Salute. Questi dati **n
 tuo dispositivo** per essere inviati allo sviluppatore e **non vengono utilizzati per
 pubblicità, marketing o data mining**, in conformità alle linee guida di Apple. Puoi revocare
 in ogni momento i permessi da *Impostazioni → Salute → Accesso ai dati e dispositivi*.
-Unica eccezione, su tua richiesta esplicita: se nella Guida dimagrimento premi *Analizza la mia
-settimana*, le calorie attive giornaliere lette da Salute sono incluse nel riepilogo inviato ad
+Unica eccezione, su tua richiesta esplicita: quando chiedi una valutazione al *Coach* (tasto AI)
+o nella Guida dimagrimento (*Analizza la mia settimana*), calorie attive, passi e allenamenti
+(tipo, durata, calorie, distanza) letti da Salute sono inclusi nel riepilogo inviato ad
 Anthropic per generare i consigli (vedi punto 5).
 
 ### Posizione (GPS)
@@ -112,10 +113,11 @@ la sincronizzazione dalle impostazioni di iCloud del dispositivo.
   - con *Check-up corporeo* → *Analizza*: le **foto del corpo** (ridimensionate) insieme a sesso,
     età, altezza, peso e IMC, misure corporee, obiettivo, livello di attività ed esito del
     check-up precedente;
-  - con *Guida dimagrimento* → *Analizza la mia settimana*: un **riepilogo** con età, sesso,
-    altezza, livello di attività, obiettivi, pesate degli ultimi 30 giorni, totali giornalieri e
-    nomi degli alimenti degli ultimi 8 giorni, misure corporee, esito dell'ultimo check-up corporeo
-    (solo testo, mai le foto) e calorie attive giornaliere lette da Apple Salute.
+  - con *Coach* (tasto AI) o *Guida dimagrimento* → *Analizza la mia settimana*: un **riepilogo**
+    con età, sesso, altezza, livello di attività, obiettivi, pesate degli ultimi 30 giorni, totali
+    giornalieri, nomi e grammi degli alimenti degli ultimi 8 giorni, misure corporee, esito
+    dell'ultimo check-up corporeo (solo testo, mai le foto) e, dal profilo principale, calorie
+    attive, passi e allenamenti degli ultimi 14 giorni letti da Apple Salute.
 
   Non vengono mai inviati nome, cognome, email o altri identificativi. Le foto dei pasti e la voce
   non includono profilo, diario o dati di Salute. La richiesta avviene con la tua chiave personale, salvata solo
