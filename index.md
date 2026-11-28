@@ -80,6 +80,13 @@ altrimenti l'audio è elaborato dai server di Apple, come per la dettatura della
 (informativa di Apple su apple.com/legal/privacy). L'audio non viene salvato dall'App e non
 viene inviato ad Anthropic: ad Anthropic arriva solo il testo, quando premi *Analizza*.
 
+### Profili collegati
+Puoi aggiungere profili collegati (per esempio un familiare) per seguirne alimentazione, peso e
+check-up dallo stesso iPhone. I loro dati restano in un archivio separato **solo su questo
+dispositivo**: non vengono sincronizzati su iCloud, non vengono letti né scritti in Apple Salute e
+non sono accessibili allo sviluppatore. Usa i profili collegati solo con il consenso della persona
+interessata. Eliminando un profilo collegato se ne cancellano tutti i dati dall'iPhone.
+
 ## 4. Sincronizzazione tramite iCloud
 
 Se hai iCloud attivo, l'App può sincronizzare il tuo profilo e i tuoi dati tra i tuoi
