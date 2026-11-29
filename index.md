@@ -2,15 +2,14 @@
 title: Informativa sulla privacy — Fitness Quest
 lang: it
 ---
-
 # Informativa sulla privacy — Fitness Quest
 
-**Ultimo aggiornamento: 27 novembre 2026**
+**Ultimo aggiornamento: 29 novembre 2026**
 
 Questa informativa descrive come l'applicazione **Fitness Quest** ("l'App") tratta le tue
-informazioni. La riservatezza dei tuoi dati è un principio fondante del progetto: **Fitness
-Quest non ha server propri, non richiede la creazione di un account e non raccoglie né
-trasmette i tuoi dati personali al suo sviluppatore.**
+informazioni. Diario, peso, gioco e tutte le funzioni di base **funzionano senza account e
+senza server**: i dati restano sul tuo dispositivo e nel tuo iCloud. Solo le **funzioni AI**,
+facoltative, richiedono un accesso e passano da un nostro server (vedi punto 5).
 
 ## 1. Titolare del trattamento
 
@@ -19,24 +18,27 @@ Il titolare del trattamento è **Nicholas Papetti**, sviluppatore dell'App.
 - **Contatto privacy:** nicholas@nettunoweb.it
 - **Sito web:** https://www.nettunoweb.it
 
-Poiché l'App non invia dati a sistemi controllati dallo sviluppatore, il titolare **non ha
-accesso** ai tuoi dati personali: questi restano sul tuo dispositivo e, se attivi la
-sincronizzazione, nel tuo spazio iCloud privato gestito da Apple.
+Se non usi le funzioni AI, il titolare **non ha accesso** ai tuoi dati: restano sul tuo
+dispositivo e, se attivi la sincronizzazione, nel tuo iCloud privato. Se le usi, il titolare
+tratta i contenuti descritti al punto 5 per il solo tempo necessario a rispondere, e i dati dell'account
+AI indicati al punto 3 finché l'account esiste (al massimo 12 mesi di inattività).
 
 ## 2. In sintesi
 
-- ❌ Nessun account, nessun login.
-- ❌ Nessun server dello sviluppatore: i tuoi dati non vengono inviati a noi.
+- ✅ Nessun account per le funzioni di base. Per le funzioni AI si usa *Accedi con Apple*, senza
+  nome né email.
+- ✅ Il nostro server non conserva foto, testi, pasti, dati di salute o risposte dell'AI.
 - ❌ Nessuna pubblicità, nessun tracciamento, nessuna profilazione, nessuna vendita di dati.
 - ❌ Nessuno strumento di analisi (analytics) di terze parti.
 - ✅ I tuoi dati restano sul tuo dispositivo e, a tua scelta, nel tuo iCloud privato.
 - ✅ Connessioni esterne solo per funzioni che scegli tu: la ricerca alimenti su Open Food Facts
-  e, se inserisci una tua chiave API, l'analisi di pasti e diario con Claude di Anthropic.
+  e, con il tuo consenso esplicito, le funzioni AI con Claude di Anthropic. Se hai fatto l'accesso AI,
+  aprendo l'App si chiede al nostro server quanti crediti restano (nessun dato di salute).
 
 ## 3. Dati trattati e dove restano
 
-Tutti i dati elencati sono trattati **localmente sul dispositivo** e non sono accessibili allo
-sviluppatore.
+I dati elencati sono trattati **localmente sul dispositivo**, salvo dove è indicato l'invio per
+le funzioni AI.
 
 | Dato | Origine | Finalità | Dove risiede |
 |---|---|---|---|
@@ -45,21 +47,22 @@ sviluppatore.
 | Allenamenti registrati e percorso GPS (sport all'aperto) | Sensori del dispositivo/Watch | Registrazione dell'allenamento e mappa del percorso | Dispositivo / Apple Salute |
 | Profilo (età, sesso, altezza, obiettivi), pasti e diario | Inseriti da te | Personalizzazione di obiettivi e statistiche, funzioni di gioco | Dispositivo (e iCloud privato, se attivo) |
 | Immagini della fotocamera | Fotocamera del dispositivo | Scansione dei codici a barre degli alimenti | Elaborate sul momento, non memorizzate |
-| Foto dei pasti (facoltative) | Fotocamera o libreria foto, su tua scelta | Riconoscimento degli alimenti e stima dei valori nutrizionali | Inviate ad Anthropic per l'analisi, non memorizzate dall'App |
+| Foto dei pasti (facoltative) | Fotocamera o libreria foto, su tua scelta | Riconoscimento degli alimenti e stima dei valori nutrizionali | Inviate all'AI solo quando premi *Analizza* (vedi punto 5); non memorizzate dall'App |
 | Foto del corpo per il check-up corporeo (facoltative, solo maggiorenni) | Fotocamera o libreria foto, su tua scelta | Stima di massa grassa, distribuzione del grasso, tono muscolare e consigli | Inviate ad Anthropic solo quando premi *Analizza*; mai salvate né sincronizzate dall'App. Sul dispositivo resta solo il risultato testuale |
 | Pasti dettati a voce (facoltativi) | Microfono, trascritti dal riconoscimento vocale di iOS | Riconoscimento degli alimenti e stima dei valori nutrizionali | L'audio non viene salvato; il testo trascritto è inviato ad Anthropic solo quando premi *Analizza* |
 | Riepilogo per il coach (facoltativo) | Profilo, diario e ultimi pasti, pesate, misure, check-up e da Apple Salute calorie attive, passi e allenamenti | Valutazione e consigli personalizzati (Coach del tasto AI e Guida dimagrimento) | Inviato ad Anthropic solo quando lo chiedi; l'ultimo consiglio resta sul dispositivo |
-| Chiave API Anthropic (facoltativa) | Inserita da te | Accesso alle funzioni Foto, Voce e Coach | Solo nel Portachiavi del dispositivo |
+| Account AI (facoltativo) | Accedi con Apple | Contare i crediti giornalieri ed evitare abusi | Sul nostro server: identificativo Apple reso pseudonimo, date di creazione, ultimo accesso e ultimo utilizzo, numero di versione della sessione, token cifrato per revocare l'accesso e consumi degli ultimi giorni. Sull'iPhone, nel Portachiavi: sessione e identificativo Apple |
 
 ### Apple Salute (HealthKit)
-L'App legge e, con il tuo permesso, scrive dati in Apple Salute. Questi dati **non lasciano il
-tuo dispositivo** per essere inviati allo sviluppatore e **non vengono utilizzati per
-pubblicità, marketing o data mining**, in conformità alle linee guida di Apple. Puoi revocare
-in ogni momento i permessi da *Impostazioni → Salute → Accesso ai dati e dispositivi*.
-Unica eccezione, su tua richiesta esplicita: quando chiedi una valutazione al *Coach* (tasto AI)
-o nella Guida dimagrimento (*Analizza la mia settimana*), calorie attive, passi e allenamenti
-(tipo, durata, calorie, distanza) letti da Salute sono inclusi nel riepilogo inviato ad
-Anthropic per generare i consigli (vedi punto 5).
+L'App legge e, con il tuo permesso, scrive dati in Apple Salute. Questi dati **non vengono mai
+utilizzati per pubblicità, marketing o data mining**, in conformità alle linee guida di Apple.
+Puoi revocare in ogni momento i permessi da *Impostazioni → Salute → Accesso ai dati e dispositivi*.
+Restano sul tuo dispositivo, **tranne** quando, con il consenso AI attivo, chiedi una valutazione al
+*Coach* (tasto AI) o nella Guida dimagrimento (*Analizza la mia settimana*): in quel momento calorie
+attive, passi e allenamenti (tipo, durata, calorie, distanza) letti da Salute sono inclusi nel
+riepilogo che passa dal nostro server, senza esservi conservato, e arriva ad Anthropic (punto 5). Se
+hai importato da Salute peso, età, sesso o altezza, anche questi valori, ormai parte del tuo profilo,
+sono inclusi nelle richieste di Coach, Guida e Check-up.
 
 ### Posizione (GPS)
 Per gli allenamenti all'aperto, l'App usa la posizione per mostrare la mappa e tracciare il
@@ -83,10 +86,11 @@ viene inviato ad Anthropic: ad Anthropic arriva solo il testo, quando premi *Ana
 
 ### Profili collegati
 Puoi aggiungere profili collegati (per esempio un familiare) per seguirne alimentazione, peso e
-check-up dallo stesso iPhone. I loro dati restano in un archivio separato **solo su questo
-dispositivo**: non vengono sincronizzati su iCloud, non vengono letti né scritti in Apple Salute e
-non sono accessibili allo sviluppatore. Usa i profili collegati solo con il consenso della persona
-interessata. Eliminando un profilo collegato se ne cancellano tutti i dati dall'iPhone.
+check-up dallo stesso iPhone. I loro dati sono salvati in un archivio separato **solo su questo
+dispositivo**: non vengono sincronizzati su iCloud e non vengono letti né scritti in Apple Salute.
+Se usi una funzione AI per un profilo collegato, i dati di quella persona indicati al punto 5 passano
+dal nostro server e arrivano ad Anthropic: serve un consenso AI separato per quel profilo, da dare
+solo se la persona interessata è d'accordo. Usa i profili collegati solo con il suo consenso. Eliminando un profilo collegato se ne cancellano tutti i dati dall'iPhone.
 
 ## 4. Sincronizzazione tramite iCloud
 
@@ -105,24 +109,35 @@ la sincronizzazione dalle impostazioni di iCloud del dispositivo.
 - **Apple iCloud:** utilizzato come tuo spazio di archiviazione personale per la
   sincronizzazione (vedi punto 4).
 
-- **Anthropic (anthropic.com) - funzioni facoltative "Foto", "Voce" e "Coach":** se inserisci una
-  tua chiave API Anthropic, l'App invia direttamente all'API di Anthropic, e solo quando lo chiedi
-  tu:
-  - con *Foto* → *Analizza*: la **foto del pasto** (ridimensionata) ed eventuali **note**;
-  - con *Voce* → *Analizza*: il **testo trascritto** di ciò che hai dettato;
-  - con *Check-up corporeo* → *Analizza*: le **foto del corpo** (ridimensionate) insieme a sesso,
-    età, altezza, peso e IMC, misure corporee, obiettivo, livello di attività ed esito del
-    check-up precedente;
-  - con *Coach* (tasto AI) o *Guida dimagrimento* → *Analizza la mia settimana*: un **riepilogo**
-    con età, sesso, altezza, livello di attività, obiettivi, pesate degli ultimi 30 giorni, totali
-    giornalieri, nomi e grammi degli alimenti degli ultimi 8 giorni, misure corporee, esito
-    dell'ultimo check-up corporeo (solo testo, mai le foto) e, dal profilo principale, calorie
-    attive, passi e allenamenti degli ultimi 14 giorni letti da Apple Salute.
+- **Funzioni AI facoltative ("Foto", "Voce", "Coach", "Check-up corporeo"):** richiedono *Accedi
+  con Apple* e il tuo **consenso esplicito**, che puoi ritirare dal Profilo. Solo quando usi una
+  funzione, l'App invia al **nostro server**, che li inoltra ad **Anthropic**:
+  - *Foto*: la foto del pasto (ridimensionata) ed eventuali note;
+  - *Voce* e *Manca qualcosa?*: il testo dettato o scritto;
+  - *Coach* e *Guida dimagrimento*: età, sesso, altezza, livello di attività, obiettivi, pesate
+    degli ultimi 30 giorni, pasti degli ultimi 8 giorni, misure, esito dell'ultimo check-up (mai le
+    foto) e, dal profilo principale, calorie attive, passi e allenamenti degli ultimi 14 giorni
+    letti da Apple Salute;
+  - *Check-up corporeo* (solo maggiorenni): le foto del corpo con sesso, età, altezza, peso, misure,
+    obiettivo, livello di attività ed esito del check-up precedente.
 
-  Non vengono mai inviati nome, cognome, email o altri identificativi. Le foto dei pasti e la voce
-  non includono profilo, diario o dati di Salute. La richiesta avviene con la tua chiave personale, salvata solo
-  nel Portachiavi del dispositivo, e i dati sono trattati da Anthropic secondo la sua informativa
-  (anthropic.com/legal/privacy). Lo sviluppatore non riceve né conserva questi dati.
+  **Nostro server** (ospitato su Cloudflare, che agisce come responsabile del trattamento): elabora
+  questi contenuti solo per il tempo della risposta e **non li conserva né li registra nei log**.
+  Conserva soltanto i dati dell'account AI indicati al punto 3, in un database collocato nell'Unione
+  Europea. Cloudflare è una società statunitense e può elaborare le richieste anche fuori dall'UE,
+  con le garanzie del suo Data Processing Addendum (clausole contrattuali standard). L'indirizzo IP è
+  trattato da Cloudflare, e dal nostro server per pochi istanti, per consegnare e proteggere le
+  connessioni.
+
+  **Anthropic** (Stati Uniti, responsabile del trattamento; clausole contrattuali standard UE nel suo
+  Data Processing Addendum): cancella di norma i contenuti **entro 30 giorni**; quelli segnalati per
+  violazione delle regole d'uso possono essere conservati **fino a 2 anni**. Non li usa per
+  addestrare i modelli. Dettagli su privacy.claude.com.
+
+  L'App non invia nome, cognome o email. Tieni presente che una foto o un testo può comunque
+  contenere elementi che ti rendono riconoscibile (per esempio il viso).
+- **Apple (Accedi con Apple):** il nostro server scambia con Apple i codici di accesso, chiede la revoca
+  quando l'account viene eliminato (da te o per inattività) o non può essere creato, e riceve da Apple l'avviso se revochi l'accesso dalle Impostazioni.
 - **Apple (riconoscimento vocale):** vedi il paragrafo "Microfono e riconoscimento vocale".
 
 Queste sono le uniche comunicazioni verso l'esterno effettuate dall'App.
@@ -131,43 +146,54 @@ Queste sono le uniche comunicazioni verso l'esterno effettuate dall'App.
 
 Il trattamento dei dati avviene sul tuo dispositivo per fornirti le funzionalità dell'App
 (esecuzione del servizio da te richiesto) e, per l'accesso ai dati di Salute, sulla base del
-**tuo consenso** espresso tramite i permessi di sistema. Puoi revocare il consenso in qualsiasi
-momento revocando i permessi o disinstallando l'App.
+**tuo consenso** espresso tramite i permessi di sistema. Le funzioni AI trattano anche dati
+relativi alla salute (art. 9 GDPR) sulla sola base del **consenso esplicito** che dai nell'App,
+separato per ogni profilo. Il conteggio dei consumi si basa sul legittimo interesse a prevenire
+abusi. Puoi ritirare il consenso AI in qualsiasi momento da Profilo → *Funzioni AI* → *Ritira il
+consenso AI*; uscendo, eliminando l'account AI o alla scadenza dell'accesso viene ritirato per tutti i profili. Puoi revocare i permessi di Salute, fotocamera e microfono dalle Impostazioni di iOS. Il ritiro non
+incide sui trattamenti già avvenuti.
 
 ## 7. Conservazione e cancellazione dei dati
 
 I dati restano sul dispositivo finché usi l'App. Per cancellarli:
 
-- **Dati locali:** disinstalla l'App dal dispositivo.
+- **Dati locali:** disinstalla l'App dal dispositivo. L'accesso AI salvato nel Portachiavi di iOS può
+  restare dopo la disinstallazione: per toglierlo esci prima dal Profilo o elimina l'account AI.
 - **Dati in iCloud:** disattiva la sincronizzazione e/o rimuovi i dati dell'App da
   *Impostazioni → [tuo nome] → iCloud → Gestisci archivio account*.
+- **Account AI:** Profilo → *Funzioni AI* → *Elimina account AI* lo cancella subito dal server. I
+  soli consumi, senza contenuti, vengono eliminati entro circa 3 giorni. Un account inutilizzato per
+  12 mesi viene eliminato automaticamente. I contenuti già inviati ad Anthropic seguono i tempi del
+  punto 5.
 - **Dati in Apple Salute:** gestiscili o eliminali dall'app Salute; revocare i permessi non
   cancella i dati già presenti in Salute.
 
 ## 8. I tuoi diritti
 
 In base al GDPR hai diritto di accesso, rettifica, cancellazione, limitazione, portabilità e
-opposizione al trattamento. Poiché tutti i dati sono sotto il tuo esclusivo controllo sul
-dispositivo e nel tuo iCloud, puoi esercitare questi diritti direttamente. Per qualsiasi domanda
-puoi scrivere a **nicholas@nettunoweb.it**. Hai inoltre il diritto di proporre reclamo al
+opposizione al trattamento. I dati sul dispositivo e nel tuo iCloud sono sotto il tuo controllo e
+puoi esercitare questi diritti direttamente dall'App. Per i dati dell'account AI sul nostro server
+puoi eliminare l'account dal Profilo; poiché il server non conosce nome né email, per accesso o
+portabilità potremmo chiederti di dimostrare che l'account è tuo. Per qualsiasi richiesta scrivi a
+**nicholas@nettunoweb.it**. Hai inoltre il diritto di proporre reclamo al
 Garante per la protezione dei dati personali.
 
 ## 9. Minori
 
-L'App non è destinata a bambini di età inferiore a 13 anni e non raccoglie consapevolmente dati
-di minori. Le informazioni su calorie, allenamento e zone cardiache sono indicative e non
+L'App non è destinata a bambini di età inferiore a 13 anni e non raccoglie consapevolmente i loro
+dati. Le funzioni AI sono riservate a chi ha **almeno 18 anni**. Le informazioni su calorie, allenamento e zone cardiache sono indicative e non
 costituiscono un parere medico.
 
 ## 10. Sicurezza
 
-Non trasferendo dati verso server dello sviluppatore, l'esposizione dei tuoi dati è ridotta al
-minimo. La sicurezza dei dati sul dispositivo e in iCloud è garantita dai meccanismi di Apple
+Le connessioni sono cifrate e il nostro server non conserva i contenuti, quindi l'esposizione dei
+tuoi dati è ridotta al minimo. La sicurezza dei dati sul dispositivo e in iCloud è garantita dai meccanismi di Apple
 (crittografia del dispositivo e dell'account iCloud).
 
 ## 11. Modifiche a questa informativa
 
-Eventuali modifiche saranno pubblicate su questa pagina con l'aggiornamento della data in alto.
-L'uso continuato dell'App dopo la pubblicazione delle modifiche ne costituisce accettazione.
+Eventuali modifiche saranno pubblicate su questa pagina con l'aggiornamento della data in alto. Se
+cambia il modo in cui trattiamo i dati sulla salute, l'App ti chiederà un nuovo consenso.
 
 ## 12. Contatti
 
