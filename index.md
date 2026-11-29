@@ -1,12 +1,12 @@
 ---
-title: Informativa sulla privacy — Fitness Quest
+title: Informativa sulla privacy — FityLife
 lang: it
 ---
-# Informativa sulla privacy — Fitness Quest
+# Informativa sulla privacy — FityLife
 
 **Ultimo aggiornamento: 29 novembre 2026**
 
-Questa informativa descrive come l'applicazione **Fitness Quest** ("l'App") tratta le tue
+Questa informativa descrive come l'applicazione **FityLife** ("l'App") tratta le tue
 informazioni. All'apertura l'App chiede di accedere con **email, Google o Apple**. Il nostro server
 conserva **solo l'account dei crediti AI**, con impronte al posto di email e identificativi. Diario, peso,
 misure e gioco restano sul tuo dispositivo e, per il profilo principale, nel tuo iCloud. Solo le **funzioni
