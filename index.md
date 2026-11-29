@@ -52,7 +52,8 @@ le funzioni AI.
 | Foto dei pasti (facoltative) | Fotocamera o libreria foto, su tua scelta | Riconoscimento degli alimenti e stima dei valori nutrizionali | Inviate all'AI solo quando premi *Analizza* (vedi punto 5); non memorizzate dall'App |
 | Foto del corpo per il check-up corporeo (facoltative, solo maggiorenni) | Fotocamera o libreria foto, su tua scelta | Stima di massa grassa, distribuzione del grasso, tono muscolare e consigli | Inviate ad Anthropic solo quando premi *Analizza*; mai salvate né sincronizzate dall'App. Sul dispositivo resta solo il risultato testuale |
 | Pasti dettati a voce (facoltativi) | Microfono, trascritti dal riconoscimento vocale di iOS | Riconoscimento degli alimenti e stima dei valori nutrizionali | L'audio non viene salvato; il testo trascritto è inviato ad Anthropic solo quando premi *Analizza* |
-| Riepilogo per il coach (facoltativo) | Profilo, diario e ultimi pasti, pesate, misure, check-up e da Apple Salute calorie attive, passi e allenamenti | Valutazione e consigli personalizzati (Coach del tasto AI e Guida dimagrimento) | Inviato ad Anthropic solo quando lo chiedi; l'ultimo consiglio resta sul dispositivo |
+| Riepilogo per il coach (facoltativo) | Profilo, diario e ultimi pasti, pesate, misure, check-up, piano sportivo del giorno, tono del coach scelto e da Apple Salute calorie attive, passi e allenamenti | Valutazione e consigli personalizzati (Coach del tasto AI e Guida dimagrimento) | Inviato ad Anthropic solo quando lo chiedi; l'ultimo consiglio resta sul dispositivo |
+| Piano sportivo (preferenze, risposte sulla salute, allenamenti segnati come fatti) | Inseriti da te | Proporre l'allenamento del giorno | Solo sul dispositivo. Al coach, quando lo chiedi, arrivano titolo, luogo, durata e quanti allenamenti hai segnato; mai le risposte sulla salute e, se hai indicato un problema, nemmeno il piano (e il coach Severo lascia il posto al Gentile). Le risposte restano valide 90 giorni, poi te le richiediamo |
 | Account | Email, Google o Apple, a tua scelta | Riconoscerti, contare i crediti giornalieri ed evitare abusi (per esempio account doppi) | Sul nostro server: impronte (HMAC) dell'identificativo Apple o Google e dell'email verificata, impronta di un identificativo casuale del dispositivo, modo di accesso (Apple, Google o email) e ultimo accesso con ciascuno, date di creazione, ultimo accesso e ultimo utilizzo, numero di versione della sessione, token cifrato per revocare l'accesso (solo con Apple) e consumi degli ultimi giorni. Per l'accesso via email: impronta dell'indirizzo e del codice, per meno di due giorni. Sull'iPhone, nel Portachiavi: sessione, identificativo casuale del dispositivo e, con Apple, identificativo Apple |
 
 ### Apple Salute (HealthKit)
@@ -117,11 +118,11 @@ la sincronizzazione dalle impostazioni di iCloud del dispositivo.
   - *Foto*: la foto del pasto (ridimensionata) ed eventuali note;
   - *Voce* e *Manca qualcosa?*: il testo dettato o scritto;
   - *Coach* e *Guida dimagrimento*: età, sesso, altezza, livello di attività, obiettivi, pesate
-    degli ultimi 30 giorni, pasti degli ultimi 8 giorni, misure, esito dell'ultimo check-up (mai le
+    degli ultimi 30 giorni, pasti degli ultimi 8 giorni, misure, piano sportivo del giorno, tono del coach scelto, esito dell'ultimo check-up (mai le
     foto) e, dal profilo principale, calorie attive, passi e allenamenti degli ultimi 14 giorni
     letti da Apple Salute;
   - *Check-up corporeo* (solo maggiorenni): le foto del corpo con sesso, età, altezza, peso, misure,
-    obiettivo, livello di attività ed esito del check-up precedente.
+    obiettivo, livello di attività, tono del coach scelto ed esito del check-up precedente.
 
   **Nostro server** (ospitato su Cloudflare, che agisce come responsabile del trattamento): elabora
   questi contenuti solo per il tempo della risposta e **non li conserva né li registra nei log**.
