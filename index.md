@@ -7,9 +7,10 @@ lang: it
 **Ultimo aggiornamento: 29 novembre 2026**
 
 Questa informativa descrive come l'applicazione **Fitness Quest** ("l'App") tratta le tue
-informazioni. Diario, peso, gioco e tutte le funzioni di base **funzionano senza account e
-senza server**: i dati restano sul tuo dispositivo e nel tuo iCloud. Solo le **funzioni AI**,
-facoltative, richiedono un accesso e passano da un nostro server (vedi punto 5).
+informazioni. All'apertura l'App chiede di accedere con **email, Google o Apple**. Il nostro server
+conserva **solo l'account dei crediti AI**, con impronte al posto di email e identificativi. Diario, peso,
+misure e gioco restano sul tuo dispositivo e, per il profilo principale, nel tuo iCloud. Solo le **funzioni
+AI**, facoltative, inviano contenuti al nostro server, che non li conserva (vedi punto 5).
 
 ## 1. Titolare del trattamento
 
@@ -18,22 +19,23 @@ Il titolare del trattamento è **Nicholas Papetti**, sviluppatore dell'App.
 - **Contatto privacy:** nicholas@nettunoweb.it
 - **Sito web:** https://www.nettunoweb.it
 
-Se non usi le funzioni AI, il titolare **non ha accesso** ai tuoi dati: restano sul tuo
-dispositivo e, se attivi la sincronizzazione, nel tuo iCloud privato. Se le usi, il titolare
-tratta i contenuti descritti al punto 5 per il solo tempo necessario a rispondere, e i dati dell'account
-AI indicati al punto 3 finché l'account esiste (al massimo 12 mesi di inattività).
+Il titolare **non ha accesso** a diario, peso, misure, foto e dati di Salute, che restano sul tuo
+dispositivo e, se attivi la sincronizzazione, nel tuo iCloud privato. Tratta i **dati dell'account**
+indicati al punto 3 finché l'account esiste (al massimo 12 mesi di inattività) e, dopo l'eliminazione, per i
+pochi giorni indicati al punto 7, e i **contenuti** che invii
+alle funzioni AI (punto 5) per il solo tempo necessario a rispondere.
 
 ## 2. In sintesi
 
-- ✅ Nessun account per le funzioni di base. Per le funzioni AI si usa *Accedi con Apple*, senza
-  nome né email.
+- ✅ Si accede con email, Google o Apple: un solo account per la stessa email. Non conserviamo nome, email
+  né identificativi originali, solo impronte. Se l'accesso non riesce si può continuare senza AI.
 - ✅ Il nostro server non conserva foto, testi, pasti, dati di salute o risposte dell'AI.
 - ❌ Nessuna pubblicità, nessun tracciamento, nessuna profilazione, nessuna vendita di dati.
 - ❌ Nessuno strumento di analisi (analytics) di terze parti.
 - ✅ I tuoi dati restano sul tuo dispositivo e, a tua scelta, nel tuo iCloud privato.
-- ✅ Connessioni esterne solo per funzioni che scegli tu: la ricerca alimenti su Open Food Facts
-  e, con il tuo consenso esplicito, le funzioni AI con Claude di Anthropic. Se hai fatto l'accesso AI,
-  aprendo l'App si chiede al nostro server quanti crediti restano (nessun dato di salute).
+- ✅ Connessioni esterne: l'accesso e, a ogni apertura, la richiesta dei crediti rimasti al nostro server
+  (nessun dato di salute); la ricerca alimenti su Open Food Facts quando la usi; le funzioni AI con Claude di
+  Anthropic, solo con il tuo consenso esplicito.
 
 ## 3. Dati trattati e dove restano
 
@@ -51,7 +53,7 @@ le funzioni AI.
 | Foto del corpo per il check-up corporeo (facoltative, solo maggiorenni) | Fotocamera o libreria foto, su tua scelta | Stima di massa grassa, distribuzione del grasso, tono muscolare e consigli | Inviate ad Anthropic solo quando premi *Analizza*; mai salvate né sincronizzate dall'App. Sul dispositivo resta solo il risultato testuale |
 | Pasti dettati a voce (facoltativi) | Microfono, trascritti dal riconoscimento vocale di iOS | Riconoscimento degli alimenti e stima dei valori nutrizionali | L'audio non viene salvato; il testo trascritto è inviato ad Anthropic solo quando premi *Analizza* |
 | Riepilogo per il coach (facoltativo) | Profilo, diario e ultimi pasti, pesate, misure, check-up e da Apple Salute calorie attive, passi e allenamenti | Valutazione e consigli personalizzati (Coach del tasto AI e Guida dimagrimento) | Inviato ad Anthropic solo quando lo chiedi; l'ultimo consiglio resta sul dispositivo |
-| Account AI (facoltativo) | Accedi con Apple | Contare i crediti giornalieri ed evitare abusi | Sul nostro server: identificativo Apple reso pseudonimo, date di creazione, ultimo accesso e ultimo utilizzo, numero di versione della sessione, token cifrato per revocare l'accesso e consumi degli ultimi giorni. Sull'iPhone, nel Portachiavi: sessione e identificativo Apple |
+| Account | Email, Google o Apple, a tua scelta | Riconoscerti, contare i crediti giornalieri ed evitare abusi (per esempio account doppi) | Sul nostro server: impronte (HMAC) dell'identificativo Apple o Google e dell'email verificata, impronta di un identificativo casuale del dispositivo, modo di accesso (Apple, Google o email) e ultimo accesso con ciascuno, date di creazione, ultimo accesso e ultimo utilizzo, numero di versione della sessione, token cifrato per revocare l'accesso (solo con Apple) e consumi degli ultimi giorni. Per l'accesso via email: impronta dell'indirizzo e del codice, per meno di due giorni. Sull'iPhone, nel Portachiavi: sessione, identificativo casuale del dispositivo e, con Apple, identificativo Apple |
 
 ### Apple Salute (HealthKit)
 L'App legge e, con il tuo permesso, scrive dati in Apple Salute. Questi dati **non vengono mai
@@ -109,8 +111,8 @@ la sincronizzazione dalle impostazioni di iCloud del dispositivo.
 - **Apple iCloud:** utilizzato come tuo spazio di archiviazione personale per la
   sincronizzazione (vedi punto 4).
 
-- **Funzioni AI facoltative ("Foto", "Voce", "Coach", "Check-up corporeo"):** richiedono *Accedi
-  con Apple* e il tuo **consenso esplicito**, che puoi ritirare dal Profilo. Solo quando usi una
+- **Funzioni AI facoltative ("Foto", "Voce", "Coach", "Check-up corporeo"):** richiedono
+  l'accesso e il tuo **consenso esplicito**, che puoi ritirare dal Profilo. Solo quando usi una
   funzione, l'App invia al **nostro server**, che li inoltra ad **Anthropic**:
   - *Foto*: la foto del pasto (ridimensionata) ed eventuali note;
   - *Voce* e *Manca qualcosa?*: il testo dettato o scritto;
@@ -123,7 +125,7 @@ la sincronizzazione dalle impostazioni di iCloud del dispositivo.
 
   **Nostro server** (ospitato su Cloudflare, che agisce come responsabile del trattamento): elabora
   questi contenuti solo per il tempo della risposta e **non li conserva né li registra nei log**.
-  Conserva soltanto i dati dell'account AI indicati al punto 3, in un database collocato nell'Unione
+  Conserva soltanto i dati dell'account indicati al punto 3, in un database collocato nell'Unione
   Europea. Cloudflare è una società statunitense e può elaborare le richieste anche fuori dall'UE,
   con le garanzie del suo Data Processing Addendum (clausole contrattuali standard). L'indirizzo IP è
   trattato da Cloudflare, e dal nostro server per pochi istanti, per consegnare e proteggere le
@@ -134,10 +136,19 @@ la sincronizzazione dalle impostazioni di iCloud del dispositivo.
   violazione delle regole d'uso possono essere conservati **fino a 2 anni**. Non li usa per
   addestrare i modelli. Dettagli su privacy.claude.com.
 
-  L'App non invia nome, cognome o email. Tieni presente che una foto o un testo può comunque
+  Alle funzioni AI non vengono inviati nome, cognome o email. Tieni presente che una foto o un testo può comunque
   contenere elementi che ti rendono riconoscibile (per esempio il viso).
 - **Apple (Accedi con Apple):** il nostro server scambia con Apple i codici di accesso, chiede la revoca
   quando l'account viene eliminato (da te o per inattività) o non può essere creato, e riceve da Apple l'avviso se revochi l'accesso dalle Impostazioni.
+- **Google (Accedi con Google, se lo scegli):** l'accesso avviene sulla pagina di Google, che riceve la
+  richiesta secondo la propria informativa (policies.google.com/privacy). Chiediamo identificativo ed email.
+  Il nostro server li trasforma in impronte, non li conserva, e chiede subito a Google di revocare
+  l'autorizzazione: non tiene alcun token di Google.
+- **Posta elettronica (se scegli l'email):** il codice viene spedito dal server di posta del titolare, che
+  per inviarlo tratta il tuo indirizzo e può tenerne traccia nei propri registri tecnici di consegna.
+- **Un solo account:** la stessa email verificata, o un accesso che colleghi tu dal Profilo, portano allo
+  stesso account. Se condividi con Apple un indirizzo nascosto, Apple ce ne dà uno diverso. Più account sullo
+  stesso dispositivo condividono i crediti del giorno.
 - **Apple (riconoscimento vocale):** vedi il paragrafo "Microfono e riconoscimento vocale".
 
 Queste sono le uniche comunicazioni verso l'esterno effettuate dall'App.
@@ -148,23 +159,26 @@ Il trattamento dei dati avviene sul tuo dispositivo per fornirti le funzionalit�
 (esecuzione del servizio da te richiesto) e, per l'accesso ai dati di Salute, sulla base del
 **tuo consenso** espresso tramite i permessi di sistema. Le funzioni AI trattano anche dati
 relativi alla salute (art. 9 GDPR) sulla sola base del **consenso esplicito** che dai nell'App,
-separato per ogni profilo. Il conteggio dei consumi si basa sul legittimo interesse a prevenire
-abusi. Puoi ritirare il consenso AI in qualsiasi momento da Profilo → *Funzioni AI* → *Ritira il
-consenso AI*; uscendo, eliminando l'account AI o alla scadenza dell'accesso viene ritirato per tutti i profili. Puoi revocare i permessi di Salute, fotocamera e microfono dalle Impostazioni di iOS. Il ritiro non
+separato per ogni profilo. La creazione dell'account
+serve a fornirti il servizio che richiedi; riconoscere account doppi e contare i consumi si basa sul legittimo
+interesse a prevenire abusi. Puoi ritirare il consenso AI in qualsiasi momento da Profilo → *Account e funzioni AI* → *Ritira il
+consenso AI*; uscendo, eliminando l'account o alla scadenza dell'accesso viene ritirato per tutti i profili. Puoi revocare i permessi di Salute, fotocamera e microfono dalle Impostazioni di iOS. Il ritiro non
 incide sui trattamenti già avvenuti.
 
 ## 7. Conservazione e cancellazione dei dati
 
 I dati restano sul dispositivo finché usi l'App. Per cancellarli:
 
-- **Dati locali:** disinstalla l'App dal dispositivo. L'accesso AI salvato nel Portachiavi di iOS può
-  restare dopo la disinstallazione: per toglierlo esci prima dal Profilo o elimina l'account AI.
+- **Dati locali:** disinstalla l'App dal dispositivo. Nel Portachiavi di iOS possono restare la sessione, che
+  si toglie uscendo o eliminando l'account, e l'identificativo casuale del dispositivo, che serve a contare i
+  crediti anche tra account diversi e si toglie solo inizializzando il dispositivo.
 - **Dati in iCloud:** disattiva la sincronizzazione e/o rimuovi i dati dell'App da
   *Impostazioni → [tuo nome] → iCloud → Gestisci archivio account*.
-- **Account AI:** Profilo → *Funzioni AI* → *Elimina account AI* lo cancella subito dal server. I
-  soli consumi, senza contenuti, vengono eliminati entro circa 3 giorni. Un account inutilizzato per
-  12 mesi viene eliminato automaticamente. I contenuti già inviati ad Anthropic seguono i tempi del
-  punto 5.
+- **Account:** Profilo → *Account e funzioni AI* → *Elimina account* lo cancella subito dal server e chiede ad
+  Apple di revocare l'accesso. Le sole **impronte** degli accessi e i consumi, senza contenuti, restano fino a
+  circa 3 giorni per impedire di azzerare i crediti ricreando l'account, poi vengono eliminati. Un account
+  inutilizzato per 12 mesi viene eliminato automaticamente. I contenuti già inviati ad Anthropic seguono i
+  tempi del punto 5.
 - **Dati in Apple Salute:** gestiscili o eliminali dall'app Salute; revocare i permessi non
   cancella i dati già presenti in Salute.
 
@@ -172,7 +186,7 @@ I dati restano sul dispositivo finché usi l'App. Per cancellarli:
 
 In base al GDPR hai diritto di accesso, rettifica, cancellazione, limitazione, portabilità e
 opposizione al trattamento. I dati sul dispositivo e nel tuo iCloud sono sotto il tuo controllo e
-puoi esercitare questi diritti direttamente dall'App. Per i dati dell'account AI sul nostro server
+puoi esercitare questi diritti direttamente dall'App. Per i dati dell'account sul nostro server
 puoi eliminare l'account dal Profilo; poiché il server non conosce nome né email, per accesso o
 portabilità potremmo chiederti di dimostrare che l'account è tuo. Per qualsiasi richiesta scrivi a
 **nicholas@nettunoweb.it**. Hai inoltre il diritto di proporre reclamo al
@@ -181,7 +195,7 @@ Garante per la protezione dei dati personali.
 ## 9. Minori
 
 L'App non è destinata a bambini di età inferiore a 13 anni e non raccoglie consapevolmente i loro
-dati. Le funzioni AI sono riservate a chi ha **almeno 18 anni**. Le informazioni su calorie, allenamento e zone cardiache sono indicative e non
+dati. L'account può essere creato da chi ha almeno 14 anni; le funzioni AI sono riservate a chi ha **almeno 18 anni**. Le informazioni su calorie, allenamento e zone cardiache sono indicative e non
 costituiscono un parere medico.
 
 ## 10. Sicurezza
