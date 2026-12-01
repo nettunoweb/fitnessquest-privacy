@@ -4,7 +4,7 @@ lang: it
 ---
 # Informativa sulla privacy — FityLife
 
-**Ultimo aggiornamento: 30 novembre 2026**
+**Ultimo aggiornamento: 1 dicembre 2026**
 
 Questa informativa descrive come l'applicazione **FityLife** ("l'App") tratta le tue
 informazioni. All'apertura l'App chiede di accedere con **email, Google o Apple**. Il nostro server
@@ -52,8 +52,8 @@ le funzioni AI.
 | Immagini della fotocamera | Fotocamera del dispositivo | Scansione dei codici a barre degli alimenti | Elaborate sul momento, non memorizzate |
 | Foto dei pasti (facoltative) | Fotocamera o libreria foto, su tua scelta | Riconoscimento degli alimenti e stima dei valori nutrizionali | Inviate all'AI solo quando premi *Analizza* (vedi punto 5); non memorizzate dall'App |
 | Foto del corpo per il check-up corporeo (facoltative, solo maggiorenni) | Fotocamera o libreria foto, su tua scelta | Stima di massa grassa, distribuzione del grasso, tono muscolare e consigli | Inviate ad Anthropic solo quando premi *Analizza*; mai salvate né sincronizzate dall'App. Sul dispositivo resta solo il risultato testuale |
-| Pasti dettati a voce (facoltativi) | Microfono, trascritti dal riconoscimento vocale di iOS | Riconoscimento degli alimenti e stima dei valori nutrizionali | L'audio non viene salvato; il testo trascritto è inviato ad Anthropic solo quando premi *Analizza* |
-| Riepilogo per il coach (facoltativo) | Profilo, diario e ultimi pasti, pesate, misure, check-up, piano sportivo del giorno, tono del coach scelto e da Apple Salute calorie attive, passi e allenamenti | Valutazione e consigli personalizzati (Coach del tasto AI e Guida dimagrimento) | Inviato ad Anthropic solo quando lo chiedi; l'ultimo consiglio resta sul dispositivo |
+| Pasti dettati a voce (facoltativi) | Microfono, trascritti dal riconoscimento vocale di iOS | Riconoscimento degli alimenti e stima dei valori nutrizionali | L'audio non viene salvato; il testo trascritto è inviato ad Anthropic solo quando premi *Analizza* (su Apple Watch, appena concludi la dettatura di *Racconta*). Il racconto e l'elenco ricevuto restano sul Watch finché non li confermi o li lasci perdere, al massimo 12 ore o fino alla prima riapertura successiva; sull'iPhone l'elenco resta finché il Watch non lo ritira, al massimo 12 ore dall'arrivo o alla prima riapertura successiva |
+| Riepilogo per il coach (facoltativo) | Profilo, diario e ultimi pasti, pesate, misure, check-up, piano sportivo del giorno, tono del coach scelto e da Apple Salute calorie attive, passi e allenamenti | Valutazione e consigli personalizzati (Coach del tasto + e Guida dimagrimento) | Inviato ad Anthropic solo quando lo chiedi; l'ultimo consiglio resta sul dispositivo |
 | Piano sportivo (preferenze, risposte sulla salute, allenamenti segnati come fatti) | Inseriti da te | Proporre l'allenamento del giorno | Solo sul dispositivo. Al coach, quando lo chiedi, arrivano titolo, luogo, durata e quanti allenamenti hai segnato; mai le risposte sulla salute e, se hai indicato un problema, nemmeno il piano (e il coach Severo lascia il posto al Gentile). Le risposte restano valide 90 giorni, poi te le richiediamo |
 | Sfide accettate (tappe, risultati del giorno, boss) | Scelte da te; risultati calcolati da diario e Apple Salute | Mostrare a che punto sei | Solo sul dispositivo e nei backup che crei. L'elenco delle sfide si scarica dal nostro server; quali accetti e come vanno non viene inviato |
 | Account | Email, Google o Apple, a tua scelta | Riconoscerti, contare i crediti giornalieri ed evitare abusi (per esempio account doppi) | Sul nostro server: impronte (HMAC) dell'identificativo Apple o Google e dell'email verificata, impronta di un identificativo casuale del dispositivo, modo di accesso (Apple, Google o email) e ultimo accesso con ciascuno, date di creazione, ultimo accesso e ultimo utilizzo, numero di versione della sessione, token cifrato per revocare l'accesso (solo con Apple) e consumi degli ultimi giorni. Per l'accesso via email: impronta dell'indirizzo e del codice, per meno di due giorni. Sull'iPhone, nel Portachiavi: sessione, identificativo casuale del dispositivo e, con Apple, identificativo Apple |
@@ -63,7 +63,7 @@ L'App legge e, con il tuo permesso, scrive dati in Apple Salute. Questi dati **n
 utilizzati per pubblicità, marketing o data mining**, in conformità alle linee guida di Apple.
 Puoi revocare in ogni momento i permessi da *Impostazioni → Salute → Accesso ai dati e dispositivi*.
 Restano sul tuo dispositivo, **tranne** quando, con il consenso AI attivo, chiedi una valutazione al
-*Coach* (tasto AI) o nella Guida dimagrimento (*Analizza la mia settimana*): in quel momento calorie
+*Coach* (tasto +) o nella Guida dimagrimento (*Analizza la mia settimana*): in quel momento calorie
 attive, passi e allenamenti (tipo, durata, calorie, distanza) letti da Salute sono inclusi nel
 riepilogo che passa dal nostro server, senza esservi conservato, e arriva ad Anthropic (punto 5). Se
 hai importato da Salute peso, età, sesso o altezza, anche questi valori, ormai parte del tuo profilo,
@@ -88,6 +88,8 @@ iOS lo trascrive in testo. Quando il dispositivo lo supporta la trascrizione avv
 altrimenti l'audio è elaborato dai server di Apple, come per la dettatura della tastiera
 (informativa di Apple su apple.com/legal/privacy). L'audio non viene salvato dall'App e non
 viene inviato ad Anthropic: ad Anthropic arriva solo il testo, quando premi *Analizza*.
+Con *Racconta* su Apple Watch la dettatura è quella di watchOS: il testo passa al tuo iPhone, che lo
+invia appena concludi la dettatura.
 
 ### Profili collegati
 Puoi aggiungere profili collegati (per esempio un familiare) per seguirne alimentazione, peso e
@@ -122,7 +124,7 @@ la sincronizzazione dalle impostazioni di iCloud del dispositivo.
   l'accesso e il tuo **consenso esplicito**, che puoi ritirare dal Profilo. Solo quando usi una
   funzione, l'App invia al **nostro server**, che li inoltra ad **Anthropic**:
   - *Foto*: la foto del pasto (ridimensionata) ed eventuali note;
-  - *Voce* e *Manca qualcosa?*: il testo dettato o scritto;
+  - *Voce* e *Manca qualcosa?*, anche da *Racconta* su Apple Watch: il testo dettato o scritto;
   - *Coach* e *Guida dimagrimento*: età, sesso, altezza, livello di attività, obiettivi, pesate
     degli ultimi 30 giorni, pasti degli ultimi 8 giorni, misure, piano sportivo del giorno, tono del coach scelto, esito dell'ultimo check-up (mai le
     foto) e, dal profilo principale, calorie attive, passi e allenamenti degli ultimi 14 giorni
