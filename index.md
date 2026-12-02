@@ -4,7 +4,7 @@ lang: it
 ---
 # Informativa sulla privacy — FityLife
 
-**Ultimo aggiornamento: 1 dicembre 2026**
+**Ultimo aggiornamento: 2 dicembre 2026**
 
 Questa informativa descrive come l'applicazione **FityLife** ("l'App") tratta le tue
 informazioni. All'apertura l'App chiede di accedere con **email, Google o Apple**. Il nostro server
@@ -34,8 +34,8 @@ alle funzioni AI (punto 5) per il solo tempo necessario a rispondere.
 - ❌ Nessuno strumento di analisi (analytics) di terze parti.
 - ✅ I tuoi dati restano sul tuo dispositivo e, a tua scelta, nel tuo iCloud privato.
 - ✅ Connessioni esterne: l'accesso e, a ogni apertura, la richiesta dei crediti rimasti al nostro server
-  (nessun dato di salute); i consigli del giorno di Home e widget e le sfide, scaricati dal nostro server senza inviare nulla su di
-  te; la ricerca alimenti su Open Food Facts quando la usi; le funzioni AI con Claude di
+  (nessun dato di salute); i consigli del giorno di Home e widget, le sfide e le domande del quiz, scaricati dal nostro server senza
+  inviare nulla su di te; la ricerca alimenti su Open Food Facts quando la usi; le funzioni AI con Claude di
   Anthropic, solo con il tuo consenso esplicito.
 
 ## 3. Dati trattati e dove restano
@@ -56,6 +56,7 @@ le funzioni AI.
 | Riepilogo per il coach (facoltativo) | Profilo, diario e ultimi pasti, pesate, misure, check-up, piano sportivo del giorno, tono del coach scelto e da Apple Salute calorie attive, passi e allenamenti | Valutazione e consigli personalizzati (Coach del tasto + e Guida dimagrimento) | Inviato ad Anthropic solo quando lo chiedi; l'ultimo consiglio resta sul dispositivo |
 | Piano sportivo (preferenze, risposte sulla salute, allenamenti segnati come fatti) | Inseriti da te | Proporre l'allenamento del giorno | Solo sul dispositivo. Al coach, quando lo chiedi, arrivano titolo, luogo, durata e quanti allenamenti hai segnato; mai le risposte sulla salute e, se hai indicato un problema, nemmeno il piano (e il coach Severo lascia il posto al Gentile). Le risposte restano valide 90 giorni, poi te le richiediamo |
 | Sfide accettate (tappe, risultati del giorno, boss) | Scelte da te; risultati calcolati da diario e Apple Salute | Mostrare a che punto sei | Solo sul dispositivo e nei backup che crei. L'elenco delle sfide si scarica dal nostro server; quali accetti e come vanno non viene inviato |
+| Risposte al quiz nutrizionale (facoltativo) | Date da te, nell'App o toccando una risposta nella notifica delle 15 | Mostrare se hai risposto giusto e proporre le domande da ripassare | Solo sul dispositivo, separate per ogni profilo; non vengono inviate e si cancellano con *Elimina tutti i dati*. Le domande si scaricano dal nostro server, con una copia già nell'App |
 | Account | Email, Google o Apple, a tua scelta | Riconoscerti, contare i crediti giornalieri ed evitare abusi (per esempio account doppi) | Sul nostro server: impronte (HMAC) dell'identificativo Apple o Google e dell'email verificata, impronta di un identificativo casuale del dispositivo, modo di accesso (Apple, Google o email) e ultimo accesso con ciascuno, date di creazione, ultimo accesso e ultimo utilizzo, numero di versione della sessione, token cifrato per revocare l'accesso (solo con Apple) e consumi degli ultimi giorni. Per l'accesso via email: impronta dell'indirizzo e del codice, per meno di due giorni. Sull'iPhone, nel Portachiavi: sessione, identificativo casuale del dispositivo e, con Apple, identificativo Apple |
 
 ### Apple Salute (HealthKit)
@@ -113,10 +114,11 @@ la sincronizzazione dalle impostazioni di iCloud del dispositivo.
   barre, l'App interroga il database pubblico e gratuito Open Food Facts inviando il **termine di
   ricerca o il codice a barre**. Non vengono trasmessi dati identificativi, di salute o del tuo
   profilo. Consulta la privacy policy di Open Food Facts sul loro sito.
-- **Consigli del giorno (Home e widget) e sfide:** testi, foto ed elenco delle sfide sono file uguali per tutti, scaricati
+- **Consigli del giorno (Home e widget), sfide e quiz:** testi, foto, elenco delle sfide e domande del quiz sono file uguali per tutti, scaricati
   dal nostro server (Cloudflare). La richiesta non contiene account, profilo, diario o dati di salute e non usa
   cookie; come per ogni connessione, Cloudflare tratta l'indirizzo IP per consegnarla e proteggerla.
-- **Notifiche (motivazione del mattino, promemoria):** sono programmate sul dispositivo; nessun server sa se e quando le ricevi.
+- **Notifiche (motivazione del mattino, quiz delle 15, promemoria):** sono programmate sul dispositivo; nessun server sa se e
+  quando le ricevi o che cosa rispondi. Il quiz delle 15 si spegne dall'App.
 - **Apple iCloud:** utilizzato come tuo spazio di archiviazione personale per la
   sincronizzazione (vedi punto 4).
 
